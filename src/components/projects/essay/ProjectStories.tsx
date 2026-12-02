@@ -57,7 +57,7 @@ export function GeometryStory() {
     </section>
     <section className={styles.geometryCoda}>
       <ProjectImage project={project} file="plate-heptagon.png" sizes="(max-width: 760px) 100vw, 48vw" />
-      <div><h2>A sketch,<br />put into practice.</h2><p>These shapes became the shapes in Chroma. A visual study moved into an everyday setting: a private journal, where a person can give a moment form and return to it later.</p><a href={CHROMA_URL}>Visit Chroma ↗</a></div>
+      <div><h2>A sketch,<br />put into practice.</h2><p>These shapes became the shapes in Chroma. A visual study moved into an everyday setting: a private journal, where a person can give a moment form and return to it later.</p><a href={CHROMA_URL}>Visit Chroma ↗︎</a></div>
     </section>
   </>;
 }

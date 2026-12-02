@@ -105,9 +105,8 @@ body {
   font-size: var(--body);
   line-height: 1.55;
   color: var(--ground);
-  /* Force text-presentation for arrow glyphs (↗ etc.) so iOS doesn't
-     render them as colored emoji. Pairs with U+FE0E variation selector
-     appended inline for older browsers without this property. */
+  /* Keep emoji-capable arrows in text style. Also append U+FE0E directly
+     after each arrow in markup: older mobile browsers ignore this property. */
   font-variant-emoji: text;
 }
 

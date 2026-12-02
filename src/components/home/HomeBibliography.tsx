@@ -28,12 +28,12 @@ export function HomeBibliography() {
         <div className={styles.introRow}>
           <h1>Studio Lab BH</h1>
           <p>An independent systems studio and research practice studying how human experience becomes legible through computation, culture, and shared environments.</p>
-          <Link href="/studio">About the studio <span aria-hidden="true">↗</span></Link>
+          <Link href="/studio">About the studio <span aria-hidden="true">↗︎</span></Link>
         </div>
         <div className={styles.introRow}>
           <h2>Brendon Hawkins</h2>
           <p>Runs the lab. A systems theorist, researcher, artist, and technologist working across software, visual art, and participatory environments.</p>
-          <Link href="/brendon">Biography & CV <span aria-hidden="true">↗</span></Link>
+          <Link href="/brendon">Biography & CV <span aria-hidden="true">↗︎</span></Link>
         </div>
       </section>
 
@@ -58,7 +58,7 @@ export function HomeBibliography() {
                   <WorkPreviewItem key={work.id} work={work}>
                     <span className={styles.year}>{work.year || "—"}</span>
                     <div className={styles.entry}>
-                      <Link href={work.href} className={styles.title}>{work.title} <span aria-hidden="true">↗</span></Link>
+                      <Link href={work.href} className={styles.title}>{work.title} <span aria-hidden="true">↗︎</span></Link>
                       <p>{work.id === "emotion-as-system" ? "A foundational architecture for affect, meaning, perception, and action." : work.summary}</p>
                     </div>
                   </WorkPreviewItem>
@@ -70,7 +70,7 @@ export function HomeBibliography() {
       </section>
       <div className={styles.contact}>
         <span>Contact</span>
-        <a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz <span aria-hidden="true">↗</span></a>
+        <a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz <span aria-hidden="true">↗︎</span></a>
       </div>
     </div>
     </WorkPreviewProvider>

@@ -58,6 +58,6 @@ export const chromaWorkshop: ProjectFileData = {
     { title: "Chroma", role: "The private journal", href: CHROMA_URL },
     { title: "Tell Me How You Feel: ACG", role: "A related encounter in shared space", href: "/projects/acg" },
     { title: "Affective Geometry", role: "Emotion as shape and color", href: "/projects/affective-geometry" },
-    { title: "Studio Lab BH", role: "Theory ↔ Research ↔ Application", href: "/studio" },
+    { title: "Studio Lab BH", role: "Theory ↔︎ Research ↔︎ Application", href: "/studio" },
   ],
 };

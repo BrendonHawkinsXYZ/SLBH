@@ -35,7 +35,7 @@ export function ProjectEssay({ slug }: { slug: EssaySlug }) {
       <div className={styles.sectionTopline}><h2 id="related-work-title">Related work</h2><Link href="/#work">All work →</Link></div>
       <div className={styles.furtherGrid}>{related.map(({ href, title, image }) => <Link href={href} key={href}>
         <div><Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes="(max-width: 760px) 100vw, 32vw" /></div>
-        <p><span>{title}</span><span aria-hidden="true">↗</span></p>
+        <p><span>{title}</span><span aria-hidden="true">↗︎</span></p>
       </Link>)}</div>
     </section>}
   </article>;

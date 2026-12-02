@@ -10,7 +10,7 @@ export function DocumentationImage({ image }: { image: DocumentImage }) {
   return <figure className={styles.figure}>
     <button type="button" className={styles.imageButton} onClick={() => dialog.current?.showModal()} aria-label={`Enlarge ${image.title}`} aria-haspopup="dialog">
       <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes="(max-width: 600px) 85vw, (max-width: 800px) 50vw, 40vw" />
-      <span className={styles.enlarge} aria-hidden="true">↗</span>
+      <span className={styles.enlarge} aria-hidden="true">↗︎</span>
     </button>
     <figcaption><span>{image.id}</span><span>{image.caption}</span></figcaption>
     <dialog ref={dialog} className={styles.imageDialog} aria-label={image.title} onClick={(event) => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
