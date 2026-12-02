@@ -215,7 +215,7 @@ export function LandingExperience({ projects, feature, biography, initialQuery }
               </div>
               <div className={styles.featureNote}>
                 <p>Different ways of giving feeling a form. An evolving series of encounters through light, drawing, food, and conversation.</p>
-                <a href={destination("collection", "series")} onClick={event => go(event, "collection", "series")}>Explore the series <span aria-hidden="true">↗</span></a>
+                <a href={destination("collection", "series")} onClick={event => go(event, "collection", "series")}>Explore the series <span aria-hidden="true">↗︎</span></a>
               </div>
             </div>
           </section>
@@ -223,7 +223,7 @@ export function LandingExperience({ projects, feature, biography, initialQuery }
           <section aria-labelledby="series-title">
             <div className={styles.sectionMarker}>
               <div><h2 id="series-title"><span>({count(series.length)})</span> Tell Me How You Feel</h2>
-                <a href={destination("collection")} onClick={event => go(event, "collection")}>View the collection <span aria-hidden="true">↗</span></a></div>
+                <a href={destination("collection")} onClick={event => go(event, "collection")}>View the collection <span aria-hidden="true">↗︎</span></a></div>
             </div>
             <div className={styles.seriesGrid}>{series.map(project => <ProjectCard key={project.slug} project={project} />)}</div>
           </section>
@@ -237,7 +237,7 @@ export function LandingExperience({ projects, feature, biography, initialQuery }
         {view === "collection" && <section aria-labelledby="collection-title" className={styles.collection}>
           <div className={styles.collectionTools}>
             <div>{groupLinks}</div>
-            <div className={styles.collectionIntroduction}><p>Encounters with feeling, and the studies that inform them.</p><a href={destination("studio")} onClick={event => go(event, "studio")}>About the practice <span aria-hidden="true">↗</span></a></div>
+            <div className={styles.collectionIntroduction}><p>Encounters with feeling, and the studies that inform them.</p><a href={destination("studio")} onClick={event => go(event, "studio")}>About the practice <span aria-hidden="true">↗︎</span></a></div>
             <div className={styles.collectionSearch}><label htmlFor="collection-search">Find a project</label><input ref={collectionSearch} id="collection-search" type="search" placeholder="Title, form, or place" value={query} onChange={event => updateQuery(event.target.value)} /></div>
           </div>
           <div className={styles.collectionHeading}>
@@ -246,20 +246,20 @@ export function LandingExperience({ projects, feature, biography, initialQuery }
           </div>
           <p className={styles.srOnly} role="status">{filtered.length} {filtered.length === 1 ? "project" : "projects"} found{query ? ` for ${query}` : ""}.</p>
           {filtered.length > 0 ? <div className={styles.collectionGrid}>{filtered.map(project => <ProjectCard key={project.slug} project={project} />)}</div>
-            : <div className={styles.empty}><p>No projects match “{query}”.</p><button onClick={() => navigate("collection")}>Return to the collection <span aria-hidden="true">↗</span></button></div>}
+            : <div className={styles.empty}><p>No projects match “{query}”.</p><button onClick={() => navigate("collection")}>Return to the collection <span aria-hidden="true">↗︎</span></button></div>}
           <button ref={searchButton} className={`${styles.mobileSearch} site-surface`} aria-haspopup="dialog" onClick={() => setSearchOpen(true)}>({count(projects.length)}) Search collection <span aria-hidden="true">↑</span></button>
         </section>}
 
         {view === "studio" && <section className={styles.studio} aria-labelledby="studio-title">
-          <div className={styles.studioColumn}><h1 ref={heading} tabIndex={-1} id="studio-title">Studio Lab BH</h1><p>{biography}</p><p className={styles.mono}>New York, NY<br />Established 2024</p><Link href="/studio">More about the studio <span aria-hidden="true">↗</span></Link></div>
-          <div className={styles.studioColumn}><h2>The current inquiry</h2><p>The studio’s current research centers affect: how internal states are described, represented, interpreted, externalized, and encountered by people and computational systems.</p><p>Tell Me How You Feel brings those questions into shared environments. A light installation, a drawing prompt, and a table each offer a different way to begin.</p><Link href="/research/emotion-as-system">Emotion as System <span aria-hidden="true">↗</span></Link><div className={styles.studioCredit}><span>Brendon Hawkins</span><span>Founder / systems theorist, researcher, artist & technologist</span><Link href="/brendon">Biography & CV <span aria-hidden="true">↗</span></Link></div></div>
+          <div className={styles.studioColumn}><h1 ref={heading} tabIndex={-1} id="studio-title">Studio Lab BH</h1><p>{biography}</p><p className={styles.mono}>New York, NY<br />Established 2024</p><Link href="/studio">More about the studio <span aria-hidden="true">↗︎</span></Link></div>
+          <div className={styles.studioColumn}><h2>The current inquiry</h2><p>The studio’s current research centers affect: how internal states are described, represented, interpreted, externalized, and encountered by people and computational systems.</p><p>Tell Me How You Feel brings those questions into shared environments. A light installation, a drawing prompt, and a table each offer a different way to begin.</p><Link href="/research/emotion-as-system">Emotion as System <span aria-hidden="true">↗︎</span></Link><div className={styles.studioCredit}><span>Brendon Hawkins</span><span>Founder / systems theorist, researcher, artist & technologist</span><Link href="/brendon">Biography & CV <span aria-hidden="true">↗︎</span></Link></div></div>
         </section>}
 
         <footer id="contact" className={styles.footer}>
           <div className={styles.offset}>
             <a className={styles.footerWordmark} href="/preview" onClick={event => go(event, "home")}>Studio Lab BH</a>
-            <div className={styles.contactBlock}><p>For conversations, collaborations,<br />and things we haven’t imagined yet.</p><a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz <span aria-hidden="true">↗</span></a><a href="https://instagram.com/studiolabbh" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></div>
-            <div className={styles.footerLinks}><Link href="/brendon">Brendon Hawkins / CV <span aria-hidden="true">↗</span></Link><a href="/" >Current site <span aria-hidden="true">↗</span></a></div>
+            <div className={styles.contactBlock}><p>For conversations, collaborations,<br />and things we haven’t imagined yet.</p><a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz <span aria-hidden="true">↗︎</span></a><a href="https://instagram.com/studiolabbh" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗︎</span></a></div>
+            <div className={styles.footerLinks}><Link href="/brendon">Brendon Hawkins / CV <span aria-hidden="true">↗︎</span></Link><a href="/" >Current site <span aria-hidden="true">↗︎</span></a></div>
             <details className={styles.colophon}><summary>Colophon</summary><div><p>Studio Lab BH<br />Images, projects & research: Studio Lab BH</p><p>Orbitron / Inter / IBM Plex Mono<br />Local time. Twenty-four colors, warm paper, and grain.</p><button onClick={replay}>Replay introduction <span aria-hidden="true">↑</span></button></div></details>
           </div>
           <div className={styles.footerBase}><span>© {new Date().getFullYear()} Studio Lab BH</span><button onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" })}>Back to top <span aria-hidden="true">↑</span></button></div>
@@ -269,7 +269,7 @@ export function LandingExperience({ projects, feature, biography, initialQuery }
 
     <dialog ref={dialog} className={`${styles.dialog} site-surface`} aria-label={searchOpen ? "Search the collection" : "Navigation"} onCancel={event => { event.preventDefault(); closePanel(); }} onClose={() => { setMenuOpen(false); setSearchOpen(false); }}>
       <div className={styles.dialogHeader}><span className={styles.wordmark}>Studio Lab BH</span><button onClick={closePanel}>Close <span aria-hidden="true">×</span></button></div>
-      {searchOpen ? <div className={styles.searchPanel}><form onSubmit={event => { event.preventDefault(); navigate("collection", group, query); }}><label htmlFor="mobile-collection-search">Find a project</label><input autoFocus id="mobile-collection-search" type="search" placeholder="Title, form, or place" value={query} onChange={event => updateQuery(event.target.value)} /><button type="submit">Show results <span aria-hidden="true">↗</span></button></form>{groupLinks}</div>
+      {searchOpen ? <div className={styles.searchPanel}><form onSubmit={event => { event.preventDefault(); navigate("collection", group, query); }}><label htmlFor="mobile-collection-search">Find a project</label><input autoFocus id="mobile-collection-search" type="search" placeholder="Title, form, or place" value={query} onChange={event => updateQuery(event.target.value)} /><button type="submit">Show results <span aria-hidden="true">↗︎</span></button></form>{groupLinks}</div>
         : <nav className={styles.menuLinks} aria-label="Mobile navigation"><a href="/preview" onClick={event => go(event, "home")}>Index</a><a href={destination("collection")} onClick={event => go(event, "collection")}>Collection</a><a href={destination("studio")} onClick={event => go(event, "studio")}>Studio</a><a href="#contact" onClick={() => { closePanel(); requestAnimationFrame(() => document.getElementById("contact")?.scrollIntoView()); }}>Contact</a></nav>}
       <div className={styles.dialogClock}><LocalReadout /></div>
     </dialog>

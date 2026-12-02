@@ -64,13 +64,13 @@ export default async function PaperPage({
             {paper.pdf && <a href={paper.pdf} download>Download paper (PDF) ↓</a>}
             {paper.venueUrl && (
               <a href={paper.venueUrl} target="_blank" rel="noopener noreferrer">
-                Read on {paper.venue || "publication site"} ↗
+                Read on {paper.venue || "publication site"} ↗︎
               </a>
             )}
             {!paper.pdf && !paper.venueUrl && <p className={styles.muted}>Full paper forthcoming.</p>}
             {paper.doi && (
               <a href={`https://doi.org/${paper.doi}`} target="_blank" rel="noopener noreferrer">
-                DOI: {paper.doi} ↗
+                DOI: {paper.doi} ↗︎
               </a>
             )}
           </div>

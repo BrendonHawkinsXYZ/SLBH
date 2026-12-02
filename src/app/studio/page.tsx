@@ -48,8 +48,8 @@ export default function StudioPage() {
         <section className={styles.section} aria-labelledby="method-heading">
           <h2 id="method-heading">Operating model</h2>
           <div className={styles.operatingModel} role="img" aria-label="Theory, research, and application continually inform and revise one another.">
-            <span>Theory</span><span className={styles.reciprocal} aria-hidden="true">↔</span>
-            <span>Research</span><span className={styles.reciprocal} aria-hidden="true">↔</span>
+            <span>Theory</span><span className={styles.reciprocal} aria-hidden="true">↔︎</span>
+            <span>Research</span><span className={styles.reciprocal} aria-hidden="true">↔︎</span>
             <span>Application</span>
           </div>
           <p>
@@ -89,7 +89,7 @@ export default function StudioPage() {
           <div className={styles.currentWork}>
             <h3 className={styles.label}>Chroma — available for iPhone</h3>
             <p>A private place to give feeling a form. The released product brings questions of description, representation, and personal authority into an everyday journal.</p>
-            <Link className={styles.textLink} href={CHROMA_URL}>Visit Chroma ↗</Link>
+            <Link className={styles.textLink} href={CHROMA_URL}>Visit Chroma ↗︎</Link>
           </div>
           <div className={styles.currentWork}>
             <h3 className={styles.label}>Tell Me How You Feel: Chroma</h3>
@@ -107,7 +107,7 @@ export default function StudioPage() {
           <h2 id="contact-heading">Contact</h2>
           <ul className={styles.contact}>
             <li><a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz</a></li>
-            <li><a href="https://instagram.com/studiolabbh" target="_blank" rel="noopener noreferrer">Instagram / @studiolabbh ↗</a></li>
+            <li><a href="https://instagram.com/studiolabbh" target="_blank" rel="noopener noreferrer">Instagram / @studiolabbh ↗︎</a></li>
           </ul>
         </section>
       </div>

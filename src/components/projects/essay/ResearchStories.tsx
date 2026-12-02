@@ -6,7 +6,7 @@ import styles from "./ProjectEssay.module.css";
 function Actions({ project }: { project: ProjectFileData }) {
   if (!project.actions?.length) return null;
   return <div className={styles.actions}>{project.actions.map((action) => action.href.startsWith("https://")
-    ? <a key={action.href} href={action.href}>{action.title} ↗</a>
+    ? <a key={action.href} href={action.href}>{action.title} ↗︎</a>
     : <Link key={action.href} href={action.href}>{action.title} →</Link>)}</div>;
 }
 

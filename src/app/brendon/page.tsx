@@ -249,7 +249,7 @@ export default function BrendonPage() {
             <li><a href="mailto:brendon@studiolabbh.xyz">brendon@studiolabbh.xyz</a></li>
             <li>
               <a href="https://instagram.com/studiolabbh" target="_blank" rel="noopener noreferrer">
-                Instagram / @studiolabbh ↗
+                Instagram / @studiolabbh ↗︎
               </a>
             </li>
           </ul>

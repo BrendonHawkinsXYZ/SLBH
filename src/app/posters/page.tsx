@@ -49,7 +49,7 @@ export default function PostersPage() {
                 rel="noopener noreferrer"
                 aria-label={`Open ${poster.title} at full resolution`}
               >
-                Open image <span aria-hidden="true">↗</span>
+                Open image <span aria-hidden="true">↗︎</span>
               </a>
             </figcaption>
           </figure>

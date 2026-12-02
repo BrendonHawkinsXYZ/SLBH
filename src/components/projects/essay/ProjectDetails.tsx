@@ -8,7 +8,7 @@ function Disclosure({ title, children }: { title: string; children: ReactNode })
 }
 
 function Connections({ links }: { links: FileLink[] }) {
-  return links.map((link) => <Link className={styles.referenceLink} href={link.href} key={link.href}><span>{link.title}{link.role && <small>{link.role}</small>}</span><span aria-hidden="true">↗</span></Link>);
+  return links.map((link) => <Link className={styles.referenceLink} href={link.href} key={link.href}><span>{link.title}{link.role && <small>{link.role}</small>}</span><span aria-hidden="true">↗︎</span></Link>);
 }
 
 export function ProjectDetails({ project }: { project: ProjectFileData }) {

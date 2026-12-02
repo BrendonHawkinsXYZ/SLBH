@@ -33,7 +33,7 @@ export function ProjectFile({ project }: { project: ProjectFileData }) {
     <div className={styles.fileGrid}>
       <aside className={styles.fileRail} aria-label="Project details and contents">
         <Facts facts={project.facts} />
-        {!!project.actions?.length && <div className={styles.actions}>{project.actions.map((link) => <FileLinkElement key={link.href} link={link}>{link.title} {link.href.startsWith("https://") ? "↗" : "→"}</FileLinkElement>)}</div>}
+        {!!project.actions?.length && <div className={styles.actions}>{project.actions.map((link) => <FileLinkElement key={link.href} link={link}>{link.title} {link.href.startsWith("https://") ? "↗︎" : "→"}</FileLinkElement>)}</div>}
         <nav className={styles.contents} aria-label="File contents">{sections.map((section, index) => <a key={section.id} href={`#${section.id}`}><span>{String(index + 1).padStart(2, "0")}</span>{section.title}</a>)}</nav>
       </aside>
       <div className={styles.fileBody}>
@@ -60,7 +60,7 @@ export function ProjectFile({ project }: { project: ProjectFileData }) {
         </section>)}
         {!!project.images.length && <section id="documentation" className={styles.fileSection}>{heading("documentation")}<DocumentationCarousel images={project.images} /></section>}
         {project.record && <section id="record" className={styles.fileSection}>{heading("record")}<Facts facts={project.record.facts} />{project.record.paragraphs?.map((paragraph) => <p className={styles.recordNote} key={paragraph}>{paragraph}</p>)}</section>}
-        {!!project.references.length && <section id="references" className={styles.fileSection}>{heading("references")}<div className={styles.relatedRecords}>{project.references.map((link) => <FileLinkElement key={link.href} link={link}><span>{link.title}</span><span>{link.role}</span><span aria-hidden="true">↗</span></FileLinkElement>)}</div></section>}
+        {!!project.references.length && <section id="references" className={styles.fileSection}>{heading("references")}<div className={styles.relatedRecords}>{project.references.map((link) => <FileLinkElement key={link.href} link={link}><span>{link.title}</span><span>{link.role}</span><span aria-hidden="true">↗︎</span></FileLinkElement>)}</div></section>}
       </div>
     </div>
   </article>;

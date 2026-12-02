@@ -26,7 +26,7 @@ export default function ToolsPage() {
               <span className={styles.name}>{tool.title}</span>
               <span className={styles.description}>{tool.line}</span>
               <span className={styles.output}>{tool.out}</span>
-              <span className={styles.arrow} aria-hidden="true">↗</span>
+              <span className={styles.arrow} aria-hidden="true">↗︎</span>
             </Link>
           </li>
         ))}
