@@ -1,7 +1,9 @@
 import { CHROMA_URL } from "@/lib/site";
 import type { ProjectFileData } from "@/components/projects/ProjectFile.types";
+import { chefWillColeman } from "./projectCollaborators";
 
 export const chromaWorkshop: ProjectFileData = {
+  collaborators: [chefWillColeman],
   title: "Tell Me How You Feel: Chroma",
   statement: "Feeling, around\na shared table.",
   facts: [

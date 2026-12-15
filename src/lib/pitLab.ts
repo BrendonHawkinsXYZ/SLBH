@@ -1,6 +1,8 @@
 import type { ProjectFileData } from "@/components/projects/ProjectFile.types";
+import { anthonyGarcia, chefWillColeman, pitLabHost } from "./projectCollaborators";
 
 export const pitLab: ProjectFileData = {
+  collaborators: [chefWillColeman, anthonyGarcia, pitLabHost],
   title: "Tell Me How You Feel: PIT Lab",
   statement: "Emotion, drawn\nin public.",
   facts: [

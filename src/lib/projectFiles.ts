@@ -4,6 +4,8 @@ import { CHROMA_URL } from "./site";
 import { newYorkEmotions } from "./newYorkEmotions";
 import { pitLab } from "./pitLab";
 import { affectiveLighting, wallOfTruth } from "./earlyProjects";
+import { colorMappingPain } from "./colorMappingPain";
+import { chefWillColeman } from "./projectCollaborators";
 
 // Project narratives are edited from the existing detail pages. The index keeps
 // its frontmatter source; these records define the richer project documents.
@@ -32,11 +34,13 @@ function documentation(folder: string, items: { file: string; title: string; cap
 }
 
 export const projectFiles: Record<string, ProjectFileData> = {
+  "color-mapping-pain": colorMappingPain,
   "affective-lighting": affectiveLighting,
   "wall-of-truth": wallOfTruth,
   "new-york-emotions": newYorkEmotions,
   "tell-me-how-you-feel-pit-lab": pitLab,
   acg: {
+    collaborators: [chefWillColeman],
     title: acg.title,
     subtitle: "An installation series within Affective Computational Geometry",
     statement: "Emotional data,\nin shared space.",
@@ -154,7 +158,7 @@ export const projectFiles: Record<string, ProjectFileData> = {
       { label: "Form", value: "Instrument" },
       { label: "Continuation", value: "Global Emotions" },
     ],
-    actions: [{ title: "Explore the successor: Global Emotions", href: "/projects/global-emotions" }],
+    actions: [{ title: "Explore the archives", href: "https://www.instagram.com/americanemotions" }],
     summary: "An authored instrument that interprets public attention through emotion and color.",
     abstract: ["The project began in 2024 with a question: could public attention be interpreted as an affective field, and what would the right medium be? Color became a way to explore that question.", "The original election-period experiment used search activity as a proxy for attention. Its fields record the computational model’s interpretation of those signals, rather than a verified measurement of a population’s emotional state."],
     method: {

@@ -10,6 +10,12 @@ export type DocumentImage = {
 
 export type FileFact = { label: string; value: string };
 export type FileLink = { title: string; href: string; role?: string };
+export type FileCollaborator = {
+  name: string;
+  contribution: string;
+  affiliation?: string;
+  href?: string;
+};
 export type FileSection = {
   id: string;
   title: string;
@@ -25,6 +31,7 @@ export type ProjectFileData = {
   statement: string;
   facts: FileFact[];
   actions?: FileLink[];
+  collaborators?: FileCollaborator[];
   summary: string;
   abstract: string[];
   method: {
