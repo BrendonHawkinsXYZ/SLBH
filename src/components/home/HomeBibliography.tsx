@@ -4,15 +4,15 @@ import { getWorks, type WorkFormat } from "@/lib/works";
 import { getGalleryArtwork } from "@/lib/artwork";
 import styles from "@/components/home/HomeBibliography.module.css";
 
-const sections: { format: WorkFormat; title: string; id: string }[] = [
-  { format: "Paper", title: "Research & publications", id: "research" },
-  { format: "Product", title: "Products", id: "products" },
-  { format: "Instrument", title: "Instruments", id: "instruments" },
-  { format: "Study", title: "Studies", id: "studies" },
-  { format: "Sculpture", title: "Sculpture & spatial studies", id: "sculpture" },
-  { format: "Installation", title: "Installations", id: "installations" },
-  { format: "Program / Workshop", title: "Programs & workshops", id: "programs" },
-  { format: "Visual Work", title: "Visual work", id: "visual-work" },
+const sections: { formats: WorkFormat[]; title: string; id: string }[] = [
+  { formats: ["Paper", "Research Study"], title: "Research & publications", id: "research" },
+  { formats: ["Product"], title: "Products", id: "products" },
+  { formats: ["Instrument"], title: "Instruments", id: "instruments" },
+  { formats: ["Visual Study"], title: "Visual studies", id: "studies" },
+  { formats: ["Sculpture"], title: "Sculpture & spatial studies", id: "sculpture" },
+  { formats: ["Installation"], title: "Installations", id: "installations" },
+  { formats: ["Program / Workshop"], title: "Programs & workshops", id: "programs" },
+  { formats: ["Visual Work"], title: "Visual work", id: "visual-work" },
 ];
 
 export function HomeBibliography() {
@@ -41,13 +41,13 @@ export function HomeBibliography() {
         <div className={styles.workHeading}>
           <h2 id="work-title">Work</h2>
           <nav aria-label="Work categories">
-            {sections.filter(section => works.some(work => work.formats[0] === section.format)).map(section => (
+            {sections.filter(section => works.some(work => section.formats.includes(work.formats[0]))).map(section => (
               <a key={section.id} href={`#${section.id}`}>{section.title}</a>
             ))}
           </nav>
         </div>
         {sections.map(section => {
-          const entries = works.filter(work => work.formats[0] === section.format)
+          const entries = works.filter(work => section.formats.includes(work.formats[0]))
             .sort((a, b) => b.year.localeCompare(a.year));
           if (!entries.length) return null;
           return (

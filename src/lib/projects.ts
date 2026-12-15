@@ -18,6 +18,7 @@ export type ProjectType =
   | "Installation"
   | "Sculpture"
   | "Study"
+  | "Research Study"
   | "Paper"
   | "Visual Work"
   | "Program / Workshop"

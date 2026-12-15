@@ -1,4 +1,5 @@
 import type { ProjectFileData } from "@/components/projects/ProjectFile.types";
+import { pitLabHost } from "./projectCollaborators";
 
 export const newYorkTimeLapse = {
   src: "/projects/new-york-emotions/six-hours.gif",
@@ -29,6 +30,7 @@ const pictures = [
 ];
 
 export const newYorkEmotions: ProjectFileData = {
+  collaborators: [pitLabHost],
   title: "New York Emotions",
   statement: "The day’s reading.\nThe people in the room.",
   facts: [

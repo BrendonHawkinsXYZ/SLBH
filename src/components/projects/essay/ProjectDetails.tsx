@@ -16,6 +16,12 @@ export function ProjectDetails({ project }: { project: ProjectFileData }) {
     <div><h2>Project details</h2><dl className={styles.facts}>{project.facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl></div>
     <div className={styles.notes}>
       <Disclosure title="About the project"><p className={styles.notesLead}>{project.summary}</p>{project.abstract.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{project.actions && <Connections links={project.actions} />}</Disclosure>
+      {project.collaborators?.length ? <Disclosure title="Collaboration">
+        <dl>{project.collaborators.map((collaborator) => <div key={collaborator.name}>
+          <dt>{collaborator.href ? <Link href={collaborator.href}>{collaborator.name}</Link> : collaborator.name}</dt>
+          <dd>{collaborator.contribution}{collaborator.affiliation && <><br />{collaborator.affiliation}</>}</dd>
+        </div>)}</dl>
+      </Disclosure> : null}
       <Disclosure title={project.title === "Tell Me How You Feel: ACG" ? "How the system works" : project.method.title}>
         {project.method.columns && <div className={styles.noteColumns}>{project.method.columns.map((column) => <div key={column.title}><h3>{column.title}</h3>{column.text && <p>{column.text}</p>}{column.steps && <ol>{column.steps.map((step) => <li key={step}>{step}</li>)}</ol>}</div>)}</div>}
         {project.method.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}

@@ -39,7 +39,7 @@ export function ResearchStory({ slug, project }: { slug: string; project: Projec
     <section className={styles.storyOpening}><h2>Attention leaves<br />a trace.</h2><p>The project began during the 2024 election period. Public search activity supplied a signal; an authored model assigned emotional weights and colors. Each interpretation became part of a field.</p></section>
     <section className={styles.archiveSpread}>
       <EssayImage project={project} file="render-2024.png" caption="The archival plate: American Emotions, 185 days." />
-      <div><h2>A record,<br />over time.</h2><p>The individual traces accumulate. Read together, they make a visual record of the model’s interpretations of public attention.</p><p>The field carries those interpretations. It does not establish how a population felt.</p><Actions project={project} /></div>
+      <div><h2>A record,<br />over time.</h2><p>The individual traces accumulate. Read together, they make a visual record of the model’s interpretations of public attention.</p><p>The field carries those interpretations. It does not establish how a population felt.</p><p>The project was documented daily on Instagram, where the full record remains available.</p><Actions project={project} /></div>
     </section>
   </>;
 

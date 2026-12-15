@@ -6,9 +6,8 @@ import { SITE_URL } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  // Top-level content pages. (/research redirects to the latest paper, so the
-  // individual papers below stand in for it.)
-  const staticPaths = ["", "/studio", "/brendon", "/diagrams", "/posters", "/chroma/privacy", "/chroma/terms"];
+  // Top-level content pages, including the combined research/publication index.
+  const staticPaths = ["", "/studio", "/brendon", "/research", "/diagrams", "/posters", "/chroma/privacy", "/chroma/terms"];
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${SITE_URL}${path}`,
     lastModified: now,
