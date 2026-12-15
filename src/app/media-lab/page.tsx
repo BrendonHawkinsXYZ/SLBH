@@ -15,6 +15,5 @@ export default function MediaLabPage() {
         <span>{group.name}<span aria-hidden="true">→︎</span></span>
       </Link>)}
     </nav>
-    <Link className={styles.explore} href="/media-lab/projects">Explore all projects <span aria-hidden="true">↗︎</span></Link>
   </>;
 }

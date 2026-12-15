@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
   // Top-level content pages, including the combined research/publication index.
-  const staticPaths = ["", "/studio", "/brendon", "/research", "/diagrams", "/posters", "/chroma/privacy", "/chroma/terms"];
+  const staticPaths = ["", "/studio", "/brendon", "/projects", "/research", "/diagrams", "/posters", "/chroma/privacy", "/chroma/terms"];
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${SITE_URL}${path}`,
     lastModified: now,

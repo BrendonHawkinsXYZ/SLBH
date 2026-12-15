@@ -457,6 +457,13 @@ html[data-home-opening]:not([data-home-opening="ready"]) { overflow: hidden; }
 html[data-home-opening]:not([data-home-opening="ready"]) .floating-shape { visibility: hidden; }
 html:is([data-home-opening="intro"], [data-home-opening="out"]) .circle-cursor { visibility: hidden; }
 
+/* The Media Lab uses the same arrival treatment with group-specific questions. */
+html[data-media-lab-opening="intro"] .media-lab-intro,
+html[data-media-lab-opening="out"] .media-lab-intro { display: grid; }
+html[data-media-lab-opening="out"] .media-lab-intro { opacity: 0; pointer-events: none; transition: opacity 450ms var(--ease-out); }
+html[data-media-lab-opening]:not([data-media-lab-opening="ready"]) { overflow: hidden; }
+html:is([data-media-lab-opening="intro"], [data-media-lab-opening="out"]) :is(.circle-cursor, .floating-shape) { visibility: hidden; }
+
 [data-home-visual] { opacity: 1; transition: opacity 700ms var(--ease-out); }
 [data-home-visual][data-home-ready="false"],
 html[data-home-opening]:not([data-home-opening="image"]):not([data-home-opening="ready"]) [data-home-visual] {

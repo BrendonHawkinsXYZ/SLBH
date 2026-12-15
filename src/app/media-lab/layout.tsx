@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import styles from "@/components/media-lab/MediaLab.module.css";
+import { MediaLabOpening } from "@/components/media-lab/MediaLabOpening";
+import { mediaLabOpeningInit } from "@/lib/mediaLabOpening";
 
 export const metadata: Metadata = {
   title: "Media Lab — Studio Lab BH",
@@ -9,11 +11,14 @@ export const metadata: Metadata = {
 };
 
 export default function MediaLabLayout({ children }: { children: React.ReactNode }) {
-  return <div className={styles.shell}>
+  return <>
+    <script id="media-lab-opening-init" dangerouslySetInnerHTML={{ __html: mediaLabOpeningInit }} />
+    <MediaLabOpening><div className={styles.shell}>
     <header className={styles.header}>
-      <Link className={styles.wordmark} href="/media-lab">STUDIO LAB BH</Link>
-      <Link href="/media-lab/projects">All projects <span aria-hidden="true">↗︎</span></Link>
+      <Link className={styles.wordmark} href="/">STUDIO LAB BH</Link>
+      <Link href="/projects">All projects <span aria-hidden="true">↗︎</span></Link>
     </header>
     {children}
-  </div>;
+    </div></MediaLabOpening>
+  </>;
 }
