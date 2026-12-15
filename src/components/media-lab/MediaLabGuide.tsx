@@ -16,6 +16,7 @@ export function MediaLabGuide({ group }: { group: MediaLabGroup }) {
       <div className={styles.featureCopy}>
         <p>Start here</p>
         <h2>{featured.title}</h2>
+        <p className={styles.featureDescription}>{featured.guideDescription}</p>
         <span className={styles.viewProject}>View project <span aria-hidden="true">↗︎</span></span>
       </div>
       <div className={styles.featureImage}>
@@ -26,7 +27,7 @@ export function MediaLabGuide({ group }: { group: MediaLabGroup }) {
       {remaining.map((work, index) => <li key={work.id}>
         <Link href={work.href}>
           <span className={styles.number}>{String(index + 2).padStart(2, "0")}</span>
-          <span>{work.title}</span><span aria-hidden="true">↗︎</span>
+          <span><span className={styles.projectTitle}>{work.title}</span><span className={styles.projectDescription}>{work.guideDescription}</span></span><span aria-hidden="true">↗︎</span>
         </Link>
       </li>)}
     </ol>

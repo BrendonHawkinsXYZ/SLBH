@@ -85,3 +85,19 @@ export function getSelectedWorks(featuredWorkId: string): Work[] {
     return work && work.id !== featuredWorkId ? [work] : [];
   });
 }
+
+export function getWorkIndexSections() {
+  const sections: { title: string; formats: WorkFormat[] }[] = [
+    { title: "Research & publications", formats: ["Paper"] },
+    { title: "Products", formats: ["Product"] },
+    { title: "Programs & workshops", formats: ["Program / Workshop"] },
+    { title: "Installations & instruments", formats: ["Installation", "Instrument", "Sculpture"] },
+    { title: "Studies", formats: ["Research Study", "Visual Study"] },
+    { title: "Visual work", formats: ["Visual Work"] },
+  ];
+  const works = getWorks();
+  return sections.map(section => ({
+    title: section.title,
+    works: works.filter(work => work.formats.some(format => section.formats.includes(format))),
+  })).filter(section => section.works.length > 0);
+}
